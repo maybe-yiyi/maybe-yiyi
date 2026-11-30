@@ -4,21 +4,18 @@
 
 # Hey, I'm Yiyoung!
 
-I am a freshman studying Information Systems at Carnegie Mellon University (CMU) with a minor in Computer Science. <br>
-I'm interested in computer systems, emergent intelligence, and computer graphics! <br>
+I am a sophomore studying Information Systems at Carnegie Mellon University (CMU) with a minor in Computer Science. <br>
+I'm interested in computer systems, complexity theory, and category theory! <br>
 I would also totally be studying physics (quantum mechanics & co.) if I wasn't studying tech.
 
 ## What I'm up to
-* Working on audio projects at Texas Instruments this summer
-* Managing the development for a voting app to be used by the undergraduate Senate + other student orgs.
-* Rewriting all of the frontend of CMU Courses (a lot of frontend, wow!)
-* Working on a CMU Discord bot to help with courses, dining locations, and other fun features
-* Helping with the CMIMC websites
+* Working on the [CMIMC](https://cmimc.com) website (reimplemting a gradescope-like system)
+* Hopefully taking 15411 Compiler Design next semester
+* Doing school, I guess
 
 ## (External) Projects
 - [Dalmatian](https://github.com/ScottyLabs/dalmatian)
 - [TartanVote](https://github.com/ScottyLabs/tartan-vote)
-- [CMUCourses](https://github.com/ScottyLabs/courses)
 - [Bus Sign](https://github.com/ScottyLabs/bus-sign)
 
 ## Favorite Languages
